@@ -1,0 +1,40 @@
+[33mERROR[39m: POST  /api/sessions/login - 11:03:03 AM -Invalid credentials
+[33mERROR[39m: POST  /api/sessions/login - 10:31:27 AM -Invalid credentials
+[33mERROR[39m: POST  /api/sessions/register - 7:08:38 PM -"name" is required,"verfyCode" is required
+[33mERROR[39m: POST  /api/sessions/register - 7:08:57 PM -"verfyCode" is required
+[33mERROR[39m: POST  /api/sessions/register - 7:14:37 PM -El nombre debe tener minimo 3 caracteres,"verfyCode" is required
+[33mERROR[39m: POST  /api/sessions/register - 7:15:03 PM -"verfyCode" is required
+[33mERROR[39m: POST  /api/sessions/register - 7:15:06 PM -El nombre tiene que tener un maximo de 15 caracteres,"verfyCode" is required
+[33mERROR[39m: POST  /api/sessions/register - 7:32:01 AM -El email tiene que tener un maximo de 15 caracteres,"verfyCode" is required
+[33mERROR[39m: POST  /api/sessions/register - 7:34:04 AM -code is not defined
+[33mERROR[39m: POST  /api/sessions/register - 7:34:38 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 7:35:39 AM -verfyCode is not defined
+[33mERROR[39m: POST  /api/sessions/register - 7:37:46 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 7:38:09 AM -code is not defined
+[33mERROR[39m: POST  /api/sessions/register - 7:40:39 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 7:40:50 AM -code is not defined
+[33mERROR[39m: POST  /api/sessions/register - 7:47:06 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 7:50:49 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 7:51:18 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 7:52:32 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/password - 7:55:42 AM -policies.includes is not a function
+[33mERROR[39m: POST  /api/sessions/password - 7:55:54 AM -policies.includes is not a function
+[33mERROR[39m: POST  /api/sessions/password - 7:56:30 AM -Cannot destructure property 'email' of 'req.body' as it is undefined.
+[33mERROR[39m: POST  /api/sessions/password - 8:02:50 AM -Cast to ObjectId failed for value "false" (type boolean) at path "_id" for model "users"
+[33mERROR[39m: POST  /api/sessions/password - 8:07:21 AM -crypto.randomBytes is not a function
+[33mERROR[39m: POST  /api/sessions/password - 8:07:41 AM -sendEmail is not defined
+[33mERROR[39m: PUT  /api/sessions/ressetpass - 8:17:01 AM -Cannot destructure property 'email' of 'req.body' as it is undefined.
+[33mERROR[39m: PUT  /api/sessions/ressetpass - 8:17:11 AM -Cannot destructure property 'email' of 'req.body' as it is undefined.
+[33mERROR[39m: POST  /api/sessions/login - 8:57:09 AM -Invalid credentials
+[33mERROR[39m: POST  /api/sessions/register - 10:26:43 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:26:45 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:26:47 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:26:48 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:26:54 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:27:02 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:27:21 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:27:48 AM -"role" must be a boolean
+[33mERROR[39m: POST  /api/sessions/register - 10:29:42 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 10:29:48 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 10:53:39 AM -Bad auth from register!
+[33mERROR[39m: POST  /api/sessions/register - 10:56:04 AM -Bad auth from register!

@@ -1,0 +1,220 @@
+components:
+  schemas:
+    User:
+      type: object
+      properties:
+        name:
+          description: Nombre del usuario a registrar
+          type: string
+        photo:
+          description: Foto del usuario
+          type: string
+        email:
+          description: Email del usuario
+          type: string
+        password:
+          description: Password del usuario
+          type: string
+        role:
+          description: Rol del usuario para la aplicacion
+          type: number
+        verify:
+          description: Estado de verificacion de cuenta
+          type: boolean
+        verifyCode:
+          description: Codigo de verificacion de cuenta
+          type: string
+        resetCode:
+          description: Codigo de reset de password
+          type: string
+      example:
+        name: santiago
+        photo: https://mifoto.com
+        email: santiagoalvarez@gmail.com
+        password: hola1234
+        role: 1
+
+  responses:
+    exito200One:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+          description: Codigo de estado correspondiente al exito
+        response:
+          $ref: "#/components/schemas/User"
+      example:
+        statusCode: 200
+        response:
+          name: santiago
+          photo: https://mifoto.com
+          email: santiagoalvarez@gmail.com
+          password: hola1234
+          role: 1
+
+    exito200All:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+          description: Codigo de estado correspondiente al exito
+        response:
+          type: array
+          items:
+            $ref: "#/components/schemas/User"
+      example:
+        statusCode: 200
+        response:
+          - name: santiago
+            photo: https://mifoto.com
+            email: santiagoalvarez@gmail.com
+            password: hola1234
+            role: 1
+          - name: matias
+            photo: https://mifoto.com
+            email: matias@gmail.com
+            password: mati1234
+            role: 1
+          - name: lucia
+            photo: https://mifoto.com
+            email: lucia@gmail.com
+            password: luci1234
+            role: 1
+
+    exito201:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+          description: Codigo de estado correspondiente al exito en la creacion
+        response:
+          $ref: "#/components/schemas/User"
+      example:
+        statusCode: 201
+        response:
+          name: santiago
+          photo: https://mifoto.com
+          email: santiagoalvarezz@gmail.com
+          password: hola1234
+          role: 1
+
+    exitoMensaje:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        message:
+          type: string
+          description: Texto descriptivo con el exito
+      example:
+        statusCode: 200
+        message: Mensaje de Exito
+
+    paginate:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        response:
+          type: array
+          items:
+            $ref: "#/components/schemas/User"
+        info:
+          type: object
+      example:
+        statusCode: 200
+        response:
+          - name: santiago
+            photo: https://mifoto.com
+            email: santiagoalvarez@gmail.com
+            password: hola1234
+            role: 1
+          - name: matias
+            photo: https://mifoto.com
+            email: matias@gmail.com
+            password: mati1234
+            role: 1
+          - name: lucia
+            photo: https://mifoto.com
+            email: lucia@gmail.com
+            password: luci1234
+            role: 1
+        info:
+          next: null
+          prev: null
+
+    error400:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        message:
+          type: string
+      example:
+        statusCode: 400
+        message: Not Found!
+
+    error401:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        message:
+          type: string
+      example:
+        statusCode: 401
+        message: Bad Auth! from policies
+
+    error403:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        message:
+          type: string
+      example:
+        statusCode: 403
+        message: Forbidden
+
+    error404:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        message:
+          type: string
+      example:
+        statusCode: 404
+        message: Not Found
+
+    error500:
+      type: object
+      properties:
+        statusCode:
+          type: integer
+        message:
+          type: string
+      example:
+        statusCode: 500
+        message: Server Internal Error
+
+paths:
+  /api/sessions/register:
+    post:
+      summary: Ruta para el registro de un nuevo usuario
+      tags:
+        - User
+      requestBody:
+        required: true
+        description: Datos para poder crear/registrar un usuario
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/User"
+      responses:
+        201:
+          description: Exito en el registro de un usuario
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/responses/exito201"
